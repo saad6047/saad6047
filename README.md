@@ -1,14 +1,14 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saad6047/saad6047/main/assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saad6047/saad6047/main/assets/header-light.svg">
-  <img alt="SaadStack — marketplace engineering. Built for the real workflow." src="https://raw.githubusercontent.com/saad6047/saad6047/main/assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saad6047/saad6047/main/assets/header-engineer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saad6047/saad6047/main/assets/header-engineer-light.svg">
+  <img alt="SaadStack — Full-Stack Software Engineer. Web products, SaaS, and marketplaces." src="https://raw.githubusercontent.com/saad6047/saad6047/main/assets/header-engineer-light.svg" width="100%">
 </picture>
 
-# Saad Shakeel
+# Saad Shakeel — Full-Stack Software Engineer
 
-### B2B & Multi-Vendor Marketplace Development Specialist
+**Building marketplaces, SaaS, and production-ready web applications.**
 
-**Full-Stack Software Engineer · SaaS Developer · The developer behind [SaadStack](https://www.saadstack.net)**
+The developer behind [SaadStack](https://www.saadstack.net), specializing in B2B and multi-vendor marketplace development.
 
 <p>
   <a href="https://www.saadstack.net"><img src="https://raw.githubusercontent.com/saad6047/saad6047/main/assets/contact-portfolio.svg" alt="SaadStack portfolio" height="30"></a>
@@ -46,40 +46,64 @@ I use AI tools to move through repetitive work faster. I still review the code, 
 
 ## Selected shipped work
 
-### [Share4Share](https://share4share.com)
+Public showcases document my contribution and link to the running products. Client application source code remains private.
+
+### [Share4Share](https://github.com/saad6047/share4share-showcase)
 **Creator collaboration marketplace · Full-stack implementation**
+
+[![Share4Share product preview](https://www.saadstack.net/images/ongoing-projects/share4share.webp)](https://github.com/saad6047/share4share-showcase)
 
 Creator discovery and audience-fit matching, structured collaboration requests, real-time messaging, proof of fulfillment, reviews, subscriptions, and analytics.
 
 `Next.js` `Node.js` `Socket.IO` `Stripe`
 
-### [Eiphen](https://dev.eiphen.com/)
+[View showcase](https://github.com/saad6047/share4share-showcase) · [Live product](https://share4share.com)
+
+### [Eiphen](https://github.com/saad6047/eiphen-showcase)
 **AI-powered event marketplace · Marketplace & workflow development**
+
+[![Eiphen product preview](https://www.saadstack.net/images/projects/eiphen.webp)](https://github.com/saad6047/eiphen-showcase)
 
 Planner discovery, event briefs, vendor management, and AI-generated contracts. Real-time chat connects quotes, acceptance, and coordination to the event itself.
 
 `Next.js` `TypeScript` `Socket.IO` `AI workflows`
 
-### [The Event Market](https://bukomeh.com)
+[View showcase](https://github.com/saad6047/eiphen-showcase) · [Explore product](https://dev.eiphen.com/)
+
+### [The Event Market](https://github.com/saad6047/the-event-market-showcase)
 **Two-sided event marketplace · Customer & vendor flows**
+
+[![The Event Market product preview](https://www.saadstack.net/images/projects/event-market.webp)](https://github.com/saad6047/the-event-market-showcase)
 
 Vendor discovery, bookings, budgeting, contracts, reviews, and payment experiences. Event-synced conversations keep quotes and booking actions connected to the workflow.
 
 `Next.js` `Node.js` `Socket.IO` `Payments`
 
-### [Omniverse](https://omniverseunited.com)
-**Commerce marketplace · Customer, vendor & admin foundations**
+[View showcase](https://github.com/saad6047/the-event-market-showcase) · [Live product](https://bukomeh.com)
 
-A marketplace for Black-owned brands, with account architecture, store onboarding, private storefront previews, publication rules, and administration.
+### [Quattro Premium](https://github.com/saad6047/quattro-premium-showcase)
+**Digital publishing · Subscription reading platform**
 
-`Next.js` `Node.js` `MongoDB` `AWS S3`
+[![Quattro Premium product preview](https://www.saadstack.net/images/projects/quattro-premium.webp)](https://github.com/saad6047/quattro-premium-showcase)
 
-### [SmartShifts](https://smartshifts.co.uk)
+A responsive platform for discovering free and premium stories, reading samples, managing subscriptions, and supporting signed-author applications.
+
+`React` `Next.js` `TypeScript` `MongoDB`
+
+[View showcase](https://github.com/saad6047/quattro-premium-showcase) · [Live product](https://www.tagalogonlinestories.com)
+
+### [SmartShifts](https://github.com/saad6047/smartshifts-showcase)
 **UK workforce marketplace · Frontend contribution**
+
+[![SmartShifts product preview](https://www.saadstack.net/images/projects/smartshifts.webp)](https://github.com/saad6047/smartshifts-showcase)
 
 Responsive interfaces, reusable React components, and REST API integration for a platform connecting businesses with vetted shift workers. My contribution was the frontend experience.
 
 `React` `Next.js` `TypeScript`
+
+[View showcase](https://github.com/saad6047/smartshifts-showcase) · [Live product](https://smartshifts.co.uk)
+
+**Also shipped:** [Omniverse](https://omniverseunited.com) — a commerce marketplace for Black-owned brands, with customer and vendor accounts, store onboarding, private storefront previews, and admin foundations. `Next.js` · `Node.js` · `MongoDB` · `AWS S3`
 
 **[Explore the complete portfolio and ongoing work](https://www.saadstack.net/work)**
 
