@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="SaadStack — marketplace engineering">
+<rect x="1" y="1" width="1198" height="278" rx="20" fill="#0d1117" stroke="#303b45" stroke-width="2"/>
+<path d="M816 1v278M916 1v278M1016 1v278M1116 1v278M766 60h433M766 140h433M766 220h433" stroke="#303b45" opacity=".35"/>
+<rect x="44" y="43" width="42" height="42" rx="11" fill="#c7ff4a"/>
+<path d="M75 54H59a6 6 0 0 0 0 12h12a6 6 0 0 1 0 12H55" fill="none" stroke="#172126" stroke-width="4" stroke-linecap="round"/>
+<text x="103" y="71" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="23" font-weight="700" letter-spacing="5" fill="#f0f6fc">SAADSTACK</text>
+<text x="44" y="151" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="700" letter-spacing="-1.6" fill="#f0f6fc">Marketplace engineering.</text>
+<text x="46" y="193" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#a3b2bf">Built for the real workflow.</text>
+<path d="M46 232h110" stroke="#c7ff4a" stroke-width="4"/>
+<path d="M837 91h76v48h80v47h78" fill="none" stroke="#c7ff4a" stroke-width="3"/>
+<g fill="#131b23" stroke="#303b45" stroke-width="2"><rect x="772" y="54" width="130" height="73" rx="12"/><rect x="929" y="104" width="148" height="73" rx="12"/><rect x="1039" y="166" width="130" height="73" rx="12"/></g>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-weight="600" font-size="16" fill="#f0f6fc" text-anchor="middle"><text x="837" y="97">BUYER</text><text x="1003" y="147">WORKFLOW</text><text x="1104" y="209">SELLER</text></g>
+</svg>
