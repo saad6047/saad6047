@@ -8,7 +8,7 @@
 
 **Building marketplaces, SaaS, and production-ready web applications.**
 
-The developer behind [SaadStack](https://www.saadstack.net), specializing in B2B and multi-vendor marketplace development.
+I specialize in B2B and multi-vendor marketplace development. [SaadStack](https://www.saadstack.net) is my personal portfolio.
 
 <p>
   <a href="https://www.saadstack.net"><img src="https://raw.githubusercontent.com/saad6047/saad6047/main/assets/contact-portfolio.svg" alt="SaadStack portfolio" height="30"></a>
@@ -149,4 +149,4 @@ For a marketplace build, a SaaS product, or a senior engineering opportunity:
 
 **[SaadStack](https://www.saadstack.net)** · **[LinkedIn](https://www.linkedin.com/in/saadbuttdev/)** · **[Fiverr](https://www.fiverr.com/saad085)** · **[Email](mailto:saadtek123@gmail.com)**
 
-<sub>SaadStack is my personal developer brand. Technology marks belong to their owners; icon sources and licensing are documented in <a href="assets/ATTRIBUTION.md">assets/ATTRIBUTION.md</a>.</sub>
+<sub>SaadStack is my personal portfolio website. Technology marks belong to their owners; icon sources and licensing are documented in <a href="assets/ATTRIBUTION.md">assets/ATTRIBUTION.md</a>.</sub>
