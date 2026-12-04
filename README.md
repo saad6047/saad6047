@@ -19,7 +19,7 @@ I specialize in B2B and multi-vendor marketplace development. [SaadStack](https:
 
 ## About me
 
-I'm Saad Shakeel, an independent software engineer based in Pakistan, working with founders and teams worldwide. I have **6+ years of hands-on experience** and **50+ completed projects**, as documented in my portfolio.
+I'm Saad Shakeel, an independent software engineer based in Pakistan, working with founders and teams worldwide. I have **7+ years of hands-on experience** and **50+ completed projects**, as documented in my portfolio.
 
 Marketplaces are my main specialization. I work on the parts that make them useful: finding the right supplier, sending a quote, coordinating an event, onboarding a seller, or keeping a transaction moving. I work across the frontend, backend, integrations, testing, and deployment.
 
