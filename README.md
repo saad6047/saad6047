@@ -44,7 +44,7 @@ I'm open to senior engineering roles and selected client projects. I work direct
 
 I use AI tools to move through repetitive work faster. I still review the code, test the important flows, and take responsibility for what ships.
 
-## Selected shipped work
+## Shipped projects
 
 Public showcases document my contribution and link to the running products. Client application source code remains private.
 
@@ -103,9 +103,29 @@ Responsive interfaces, reusable React components, and REST API integration for a
 
 [View showcase](https://github.com/saad6047/smartshifts-showcase) · [Live product](https://smartshifts.co.uk)
 
-**Also shipped:** [Omniverse](https://omniverseunited.com) — a commerce marketplace for Black-owned brands, with customer and vendor accounts, store onboarding, private storefront previews, and admin foundations. `Next.js` · `Node.js` · `MongoDB` · `AWS S3`
+### [Omniverse](https://github.com/saad6047/omniverse-showcase)
+**Global commerce marketplace · Customer, vendor & admin foundations**
 
-**[Explore the complete portfolio and ongoing work](https://www.saadstack.net/work)**
+[![Omniverse product preview](https://www.saadstack.net/images/ongoing-projects/omniverse.webp)](https://github.com/saad6047/omniverse-showcase)
+
+A marketplace for Black-owned brands, with customer and vendor accounts, store onboarding, private storefront previews, publication rules, and admin foundations.
+
+`Next.js` `Node.js` `MongoDB` `AWS S3`
+
+[View showcase](https://github.com/saad6047/omniverse-showcase) · [Live product](https://omniverseunited.com)
+
+### [Starstruck Secrets](https://github.com/saad6047/starstruck-secrets-showcase)
+**Astrology and tarot platform · Interactive readings & AI companion**
+
+[![Starstruck Secrets product preview](https://www.saadstack.net/images/projects/stars-truck-secrets.webp)](https://github.com/saad6047/starstruck-secrets-showcase)
+
+A responsive platform for horoscopes, tarot, readings, and astrology content, with an OpenAI-powered chat experience for discussing readings and asking follow-up questions.
+
+`React` `Next.js` `OpenAI API` `MongoDB`
+
+[View showcase](https://github.com/saad6047/starstruck-secrets-showcase) · [Live product](https://starstrucksecrets.com)
+
+**[Explore all shipped work](https://www.saadstack.net/work#shipped)**
 
 ## Client feedback
 
